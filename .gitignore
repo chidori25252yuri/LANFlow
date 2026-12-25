@@ -1,0 +1,20 @@
+# Runtime user data & transfers
+/data/
+/Public/
+/Received/
+/_test_run/
+/_*
+
+# Build caches & generated artifacts
+/.gocache/
+/dist/
+/desktop/ui_dist/
+/android/build/
+/android/app/src/main/assets/
+
+# Signing keystore (never commit private keys)
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.exe
